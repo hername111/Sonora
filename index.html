@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="dark light" />
+    <!-- Chinese UI layer. Add ?lang=en (or ?lang=zh) to switch, persisted in localStorage. -->
+    <script defer src="/Sonora/milimo-zh-cn.js"></script>
+    <link rel="icon" type="image/x-icon" href="/Sonora/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/Sonora/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/Sonora/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/Sonora/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Milimo Music — AI 音乐制作 DAW</title>
+
+    <!-- FOUC Prevention Script -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('milimo_theme');
+          var isDark = saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches) || (saved === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.colorScheme = 'light';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/Sonora/assets/index-B51Ph_Su.js"></script>
+    <link rel="modulepreload" crossorigin href="/Sonora/assets/vendor-motion-Bahouh_F.js">
+    <link rel="modulepreload" crossorigin href="/Sonora/assets/vendor-react-CmbAqBGW.js">
+    <link rel="modulepreload" crossorigin href="/Sonora/assets/vendor-icons-DgauxXMi.js">
+    <link rel="stylesheet" crossorigin href="/Sonora/assets/index-BI_W50UB.css">
+  </head>
+  <body class="bg-[#f5f5f7] dark:bg-[#000000] text-[#1d1d1f] dark:text-[#f5f5f7] antialiased selection:bg-teal-500/20 selection:text-teal-700 dark:selection:text-teal-300">
+    <div id="root"></div>
+  </body>
+</html>
